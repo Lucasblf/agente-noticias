@@ -357,7 +357,9 @@ def cmd_chatid():
     for u in telegram("getUpdates"):
         for v in u.values():
             if isinstance(v, dict) and "chat" in v:
-                c = v["chat"]; achou[c["id"]] = f"{c.get('type')} | {c.get('title') or c.get('first_name') or ''} | {c.get('username') or ''}"
+                c = v["chat"]
+                print("MSG:", c["id"], datetime.fromtimestamp(v.get("date", 0), TZ).strftime("%d/%m %H:%M"), (v.get("text") or "")[:20])
+                achou[c["id"]] = f"{c.get('type')} | {c.get('title') or c.get('first_name') or ''} | {c.get('username') or ''}"
     for i, nome in achou.items():
         print("CHAT ID:", i, "|", nome)
     if not achou:
