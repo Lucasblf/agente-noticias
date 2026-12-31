@@ -1,1 +1,15 @@
-{"horarios": [], "noticias": []}
+{
+ "horarios": [
+  "teste-2"
+ ],
+ "noticias": [
+  {
+   "url": "https://www.metropoles.com/minas-gerais/batizado-de-bento-macaquinho-orfao-segue-agarrado-a-pelucia-em-mg",
+   "titulo": "Batizado de Bento, macaquinho órfão segue agarrado a pelúcia em MG"
+  },
+  {
+   "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/pericles-joelma-frei-gilson-alcione-jao-e-mais-veja-programacao-do-reveillon-da-av-paulista.ghtml",
+   "titulo": "Péricles, Joelma, Frei Gilson, Alcione, Jão e mais: veja programação do Réveillon da Av. Paulista"
+  }
+ ]
+}
