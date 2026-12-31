@@ -26,3 +26,21 @@ Objetivo: mandar até 5 notícias por página (@journaldopovo = jp, @newsbr2 = n
   "jp": {"titulo": "", "card_curto": "", "card_longo": "", "desc": "", "tags": ["#a", "#b"]},
   "nb": {"titulo": "", "card_curto": "", "card_longo": "", "desc": "", "tags": ["#a", "#b"]}}]}
 ```
+
+## Painel ao vivo ("Redação dos pombos")
+O Lucas acompanha a rodada num escritório 3D: artefato `1ead0807-2ec4-41b5-b171-bdc0df68cc33`. No começo de CADA etapa, registre-a de verdade com a ferramenta `mcp__claude-artifacts__db_write` (procure com ToolSearch se não estiver carregada). Antes da primeira escrita use `mcp__claude-artifacts__db_get` em `estado/agente` para pegar a versão, e mande `ifVersion` com a versão mais recente em cada escrita.
+
+`{"op":"set","path":"estado/agente","ifVersion":N,"data":{"etapa":"pauta","detalhe":"Lendo 124 notícias de 5 portais.","quando":<epoch em ms, de date +%s%3N>}}`
+
+| etapa | quando registrar |
+|---|---|
+| `pauta` | ao começar a coletar |
+| `checagem` | ao abrir as matérias e olhar as fotos |
+| `redacao` | ao escrever o lote |
+| `arte` | ao rodar a prévia |
+| `envio` | logo antes do push da fila |
+| `feito` | só depois que o GitHub Actions terminar com sucesso |
+| `erro` | se a rodada parar, com o motivo em poucas palavras |
+
+`detalhe`: uma frase curta e verdadeira, sem links. Depois do `feito`, crie também `rodadas/AAAA-MM-DD_HHMM` com `{"rotulo":"01/01, 06h","quando":<ms>,"noticias":[{"titulo":"título original","fonte":"g1"}]}`, só com o que foi mesmo enviado.
+Se passar de 40 minutos na mesma etapa, registre de novo para o painel saber que o agente está vivo. O painel é um extra: se a escrita falhar, siga a rodada sem ele e conte no resumo.
