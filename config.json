@@ -1,0 +1,17 @@
+{
+  "horarios": ["06:00", "14:00", "19:00", "22:00"],
+  "posts_por_horario": 5,
+  "maximo_por_fonte": 2,
+  "horas_para_tras": 30,
+  "enviar_como": "arquivo",
+  "chat_id": {"jp": "", "nb": ""},
+  "fontes": [
+    {"nome": "g1", "url": "https://g1.globo.com/rss/g1/"},
+    {"nome": "g1", "url": "https://g1.globo.com/rss/g1/pop-arte/"},
+    {"nome": "g1", "url": "https://g1.globo.com/rss/g1/turismo-e-viagem/"},
+    {"nome": "Metrópoles", "url": "https://www.metropoles.com/feed"},
+    {"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/feed/"},
+    {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"},
+    {"nome": "Só Notícia Boa", "url": "https://www.sonoticiaboa.com.br/feed"}
+  ]
+}

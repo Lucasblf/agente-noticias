@@ -1,0 +1,40 @@
+name: Agente de notícias
+on:
+  push:
+    branches: [main]
+    paths: ["fila/*.json"]
+  workflow_dispatch:
+    inputs:
+      modo:
+        type: choice
+        options: [chatid, enviar]
+        default: chatid
+permissions:
+  contents: write
+concurrency:
+  group: agente
+  cancel-in-progress: false
+jobs:
+  agente:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      MODO: ${{ inputs.modo || 'enviar' }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt && python agente.py "$MODO"
+      - name: Guardar histórico
+        if: env.MODO == 'enviar'
+        run: |
+          git config user.name "agente-noticias"
+          git config user.email "agente@users.noreply.github.com"
+          git add -A fila historico.json
+          git diff --cached --quiet || (git commit -qm "histórico" && git pull -q --rebase && git push -q)
+          test ! -e trabalho/falhou
