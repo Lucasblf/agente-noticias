@@ -1,7 +1,8 @@
 {
  "horarios": [
   "teste-2",
-  "2026-12-31 06:00"
+  "2026-12-31 06:00",
+  "2026-12-31 14:00"
  ],
  "noticias": [
   {
@@ -31,6 +32,26 @@
   {
    "url": "https://www.sonoticiaboa.com.br/2026/12/30/incubadora-baixo-custo-bebes-prematuros",
    "titulo": "Nova incubadora 96% mais barata ajuda a salvar milhares de bebês prematuros em 37 países"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira",
+   "titulo": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/byanca-brasil-capita-do-cruzeiro-e-eleita-rainha-da-america-de-2026/",
+   "titulo": "Byanca Brasil, capitã do Cruzeiro, é eleita Rainha da América de 2026"
+  },
+  {
+   "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/31/de-sucuri-com-carrapato-a-batalha-de-oncas-pintadas-flagrantes-da-vida-selvagem-que-marcaram-2026-no-pantanal-de-ms.ghtml",
+   "titulo": "De sucuri com carrapato a batalha de onças-pintadas: flagrantes da vida selvagem que marcaram 2026 no Pantanal de MS"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/quinto-dia-util-do-ano-sera-na-segunda-semana-de-2027-veja-quando-cai-o-salario/",
+   "titulo": "Quando cai o salário em janeiro? Veja qual será o quinto dia útil em 2027"
+  },
+  {
+   "url": "https://www.metropoles.com/colunas/claudia-meireles/de-sabrina-sato-a-neymar-veja-famosos-que-aumentaram-a-familia-em-2026",
+   "titulo": "De Sabrina Sato a Neymar: veja famosos que aumentaram a família em 2026"
   }
  ]
 }
