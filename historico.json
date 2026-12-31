@@ -2,7 +2,8 @@
  "horarios": [
   "teste-2",
   "2026-12-31 06:00",
-  "2026-12-31 14:00"
+  "2026-12-31 14:00",
+  "2026-12-31 19:00"
  ],
  "noticias": [
   {
@@ -52,6 +53,26 @@
   {
    "url": "https://www.metropoles.com/colunas/claudia-meireles/de-sabrina-sato-a-neymar-veja-famosos-que-aumentaram-a-familia-em-2026",
    "titulo": "De Sabrina Sato a Neymar: veja famosos que aumentaram a família em 2026"
+  },
+  {
+   "url": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+   "titulo": "Ano Novo 2027: veja a virada pelo mundo"
+  },
+  {
+   "url": "https://g1.globo.com/pop-arte/noticia/2026/12/31/mariely-santos-das-gemeas-lacracao-anuncia-gravidez-do-primeiro-filho-nosso-maior-sonho.ghtml",
+   "titulo": "Mariely Santos, das Gêmeas Lacração, anuncia gravidez do primeiro filho"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta"
+  },
+  {
+   "url": "https://www.metropoles.com/esportes/vini-jr-e-o-maior-artilheiro-da-selecao-em-um-ano-desde-neymar-em-2014",
+   "titulo": "Vini Jr. é o maior artilheiro da Seleção em um ano desde Neymar em 2014"
+  },
+  {
+   "url": "https://www.metropoles.com/colunas/deixa-baixo/diogo-nogueira-surpreende-ivete-sangalo-em-show-beijo-na-sua-boca",
+   "titulo": "Diogo Nogueira surpreende Ivete Sangalo em show: \"Beijo na sua boca\""
   }
  ]
 }
