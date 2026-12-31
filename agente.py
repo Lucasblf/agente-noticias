@@ -350,6 +350,9 @@ def cmd_enviar():
 
 
 def cmd_chatid():
+    print("BOT: @" + telegram("getMe")["username"])
+    w = telegram("getWebhookInfo")
+    print("WEBHOOK:", "ligado" if w.get("url") else "desligado", "| pendentes:", w.get("pending_update_count"))
     achou = {}
     for u in telegram("getUpdates"):
         for v in u.values():
