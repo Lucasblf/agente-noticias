@@ -8,7 +8,7 @@ Objetivo: mandar até 5 notícias por página (@journaldopovo = jp, @newsbr2 = n
 4. **Escolher** até 5, variadas, de interesse nacional, no máximo 2 por fonte. Separe algumas reservas.
 5. **Abrir.** `python3 agente.py abrir URL...`, leia os textos e veja `trabalho/fotos.jpg`.
 6. **Escrever** `trabalho/lote.json` (formato abaixo) e rodar `python3 agente.py previa trabalho/lote.json`. Corrija o que ele apontar e olhe `trabalho/previa.jpg`: rosto cortado, marca d'água, texto errado.
-7. **Entregar.** Copie para `fila/AAAA-MM-DD_HHMM.json`, espere até a hora marcada se faltar tempo, faça commit só desse arquivo e `git push origin main`. O GitHub Actions envia no Telegram e atualiza o histórico. Confira pela API (`gh api repos/Lucasblf/agente-noticias/actions/runs`) se terminou com sucesso.
+7. **Entregar.** Copie para `fila/AAAA-MM-DD_HHMM.json`, espere até a hora marcada se faltar tempo (`sleep` em partes de até 9 minutos, em primeiro plano), faça commit só desse arquivo e `git push origin main`. O GitHub Actions envia no Telegram e atualiza o histórico. Confira pela API (`gh api repos/Lucasblf/agente-noticias/actions/runs`) se terminou com sucesso.
 
 ## Regras
 - Só notícia boa, leve, curiosa ou útil. Nunca crime, morte, acidente, tragédia, guerra, violência, prisão, doença grave, briga, acusação, bets, loteria ou publicidade. Política: evite; só serviço útil, em tom neutro.

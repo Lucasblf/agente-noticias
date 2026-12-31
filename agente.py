@@ -341,7 +341,7 @@ def cmd_enviar():
         except Exception as e:
             falhou = True; print("ERRO:", arq.name, limpo(e))
             try:
-                telegram("sendMessage", {"chat_id": chat("jp"), "text": f"⚠️ Agente de notícias: {limpo(e)}"})
+                telegram("sendMessage", {"chat_id": chat("avisos"), "text": f"⚠️ Agente de notícias: {limpo(e)}"})
             except Exception:
                 pass
         arq.unlink()
