@@ -4,7 +4,7 @@
   "maximo_por_fonte": 2,
   "horas_para_tras": 30,
   "enviar_como": "arquivo",
-  "chat_id": {"jp": "", "nb": ""},
+  "chat_id": {"jp": "7765311335", "nb": "7765311335"},
   "fontes": [
     {"nome": "g1", "url": "https://g1.globo.com/rss/g1/"},
     {"nome": "g1", "url": "https://g1.globo.com/rss/g1/pop-arte/"},
