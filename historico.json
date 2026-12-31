@@ -1,6 +1,7 @@
 {
  "horarios": [
-  "teste-2"
+  "teste-2",
+  "2026-12-31 06:00"
  ],
  "noticias": [
   {
@@ -10,6 +11,26 @@
   {
    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/pericles-joelma-frei-gilson-alcione-jao-e-mais-veja-programacao-do-reveillon-da-av-paulista.ghtml",
    "titulo": "Péricles, Joelma, Frei Gilson, Alcione, Jão e mais: veja programação do Réveillon da Av. Paulista"
+  },
+  {
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/reveillon-2027-cidades-sem-rojoes-drones-fogos-baixo-ruido",
+   "titulo": "Réveillon 2027 inclusivo: 10 cidades sem rojões terão drones ou fogos de baixo ruído na virada"
+  },
+  {
+   "url": "https://g1.globo.com/educacao/noticia/2026/12/31/reveillon-ja-foi-nome-de-lanche-noturno-e-ceia-de-natal-como-a-palavra-virou-sinonimo-de-ano-novo.ghtml",
+   "titulo": "'Réveillon' já foi nome de lanche noturno e ceia de Natal; como a palavra virou sinônimo de Ano-Novo?"
+  },
+  {
+   "url": "https://g1.globo.com/ciencia/noticia/2026/12/31/meteoro-visto-no-rj-e-em-sp-no-dia-22.ghtml",
+   "titulo": "Meteoro visto no RJ e em SP no dia 22 tinha energia equivalente a 80 t de TNT"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/saude/tecnologia-para-idosos-protocolos-cardiovasculares-e-saude-da-mulher-veja-as-leis-que-entram-em-vigor-em-2027/",
+   "titulo": "Tecnologia para idosos, protocolos cardiovasculares e saúde da mulher: veja as leis que entram em vigor em 2027"
+  },
+  {
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/incubadora-baixo-custo-bebes-prematuros",
+   "titulo": "Nova incubadora 96% mais barata ajuda a salvar milhares de bebês prematuros em 37 países"
   }
  ]
 }
