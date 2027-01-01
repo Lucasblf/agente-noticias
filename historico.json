@@ -3,7 +3,8 @@
   "teste-2",
   "2026-12-31 06:00",
   "2026-12-31 14:00",
-  "2026-12-31 19:00"
+  "2026-12-31 19:00",
+  "2026-12-31 22:00"
  ],
  "noticias": [
   {
@@ -73,6 +74,26 @@
   {
    "url": "https://www.metropoles.com/colunas/deixa-baixo/diogo-nogueira-surpreende-ivete-sangalo-em-show-beijo-na-sua-boca",
    "titulo": "Diogo Nogueira surpreende Ivete Sangalo em show: \"Beijo na sua boca\""
+  },
+  {
+   "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/reveillon-de-copacabana-deve-reunir-25-milhoes-de-pessoas-para-shows-e-queima-de-fogos.ghtml",
+   "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos"
+  },
+  {
+   "url": "https://g1.globo.com/pop-arte/noticia/2026/12/31/a-origem-dos-rituais-de-reveillon-do-brasil.ghtml",
+   "titulo": "A origem dos rituais de Réveillon do Brasil"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado"
+  },
+  {
+   "url": "https://www.metropoles.com/colunas/metropoles-games/gta-6-pedido-de-registro-de-marca-reforca-rumores-sobre-modo-rp",
+   "titulo": "GTA 6: pedido de registro de marca reforça rumores sobre modo RP"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027",
+   "titulo": "Corridas de rua marcam a virada do ano e inspiram metas para 2027"
   }
  ]
 }
