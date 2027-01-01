@@ -5,7 +5,8 @@
   "2026-12-31 14:00",
   "2026-12-31 19:00",
   "2026-12-31 22:00",
-  "2027-01-01 06:00"
+  "2027-01-01 06:00",
+  "2027-01-01 14:00"
  ],
  "noticias": [
   {
@@ -115,6 +116,26 @@
   {
    "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/brasil-festeja-em-2027-o-centenario-de-tom-jobim-compositor-transcendental-que-fez-a-trilha-de-uma-nacao-moderna.ghtml",
    "titulo": "Brasil festeja em 2027 o centenário de Tom Jobim, compositor transcendental que fez a trilha de uma nação moderna"
+  },
+  {
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/feriados-2027-feriadoes-planejar-viagens-descanso",
+   "titulo": "Feriados de 2027: teremos até 6 feriadões para viajar, passear e descansar; planeje suas folgas"
+  },
+  {
+   "url": "https://www.metropoles.com/colunas/claudia-meireles/do-nordeste-ao-exterior-veja-como-famosos-brindaram-o-reveillon-2027",
+   "titulo": "Do Nordeste ao exterior: veja como famosos brindaram o Réveillon 2027"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
+   "titulo": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury"
+  },
+  {
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/cesta-basica-sem-impostos-2027-alimentos",
+   "titulo": "Cesta básica terá imposto zero em 2027; veja os alimentos beneficiados e quando começa"
   }
  ]
 }
