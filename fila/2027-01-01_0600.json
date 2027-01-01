@@ -1,0 +1,191 @@
+{
+ "horario": "2027-01-01 06:00",
+ "rotulo": "01/01 06h",
+ "posts": [
+  {
+   "url": "https://www.cnnbrasil.com.br/pop/filmes-de-2027-vingadores-shrek-5-e-frozen-3-lideram-estreias-do-ano/",
+   "titulo": "Filmes de 2027: “Vingadores”, “Shrek 5” e “Frozen 3” lideram estreias do ano",
+   "fonte": "CNN Brasil",
+   "dia": 1,
+   "fotos": [
+    {
+     "url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/vingadores-shrek-5-frozen-3-filmes-2027.jpg?w=1200&h=630&crop=1",
+     "corte": [
+      0,
+      334,
+      1000,
+      1000
+     ]
+    }
+   ],
+   "jp": {
+    "titulo": "🎬 Shrek 5, Frozen 3 e novo Vingadores: 2027 chega com um calendário de estreias de peso nos cinemas do Brasil",
+    "card_curto": "Shrek 5 e Frozen 3 em 2027",
+    "card_longo": "Shrek 5, Frozen 3 e Vingadores: as estreias de peso do cinema em 2027",
+    "desc": "🍿 Shrek volta em 24 de junho, Frozen 3 está previsto para 25 de novembro e Vingadores: Guerras Secretas para 16 de dezembro. 📅 Os estúdios ainda podem mudar as datas. Qual desses você vai ver na estreia?",
+    "tags": [
+     "#Cinema",
+     "#Shrek5"
+    ]
+   },
+   "nb": {
+    "titulo": "🍿 Vingadores e O Senhor dos Anéis vão estrear no mesmo dia no Brasil, e 2027 ainda terá Shrek, Sonic e Superman",
+    "card_curto": "Duelo de gigantes no cinema",
+    "card_longo": "Vingadores e O Senhor dos Anéis estreiam no mesmo dia em dezembro",
+    "desc": "⚔️ O encontro está marcado para 16 de dezembro. 🦔 Antes, tem Sonic em 18 de março, Star Wars em 27 de maio, Shrek 5 em 24 de junho e Superman em 8 de julho, com datas ainda sujeitas a mudança. Se só desse para ver um, qual seria?",
+    "tags": [
+     "#Filmes2027",
+     "#Vingadores"
+    ]
+   }
+  },
+  {
+   "url": "https://www.metropoles.com/brasil/licenca-paternidade-dobra-e-passa-de-5-para-10-dias-a-partir-de-hoje-1o-1",
+   "titulo": "Licença-paternidade dobra e passa de 5 para 10 dias a partir de hoje (1º/1)",
+   "fonte": "Metrópoles",
+   "dia": 1,
+   "fotos": [
+    {
+     "url": "https://i.metroimg.com/ua7yyWVlL4SfbQ3kVuD5zuE78zkOcSjj9gCj-XU9RqY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/licenca-paternidade-jpg.jpeg",
+     "corte": [
+      170,
+      200,
+      830,
+      680
+     ]
+    }
+   ],
+   "jp": {
+    "titulo": "👶 Mais tempo com o bebê: licença-paternidade dobra e passa de 5 para 10 dias a partir desta sexta-feira",
+    "card_curto": "Licença de pai vai a 10 dias",
+    "card_longo": "Licença-paternidade dobra e passa de 5 para 10 dias a partir de hoje",
+    "desc": "💙 É a primeira ampliação do prazo mínimo desde a Constituição de 1988, e vale também para quem adota. 📆 A contagem começa no nascimento e inclui fins de semana e feriados. Você acha que 10 dias são suficientes?",
+    "tags": [
+     "#LicençaPaternidade",
+     "#Pais"
+    ]
+   },
+   "nb": {
+    "titulo": "🍼 Começou a valer: pais com carteira assinada já têm 10 dias de licença, e o prazo deve crescer até 2029",
+    "card_curto": "Pais ganham mais dias em casa",
+    "card_longo": "Pais já têm 10 dias de licença, e o prazo deve subir nos próximos anos",
+    "desc": "📈 Pela nova lei, serão 15 dias em 2028 e até 20 em 2029, se a meta fiscal de 2028 for cumprida. 🧾 Autônomos e MEIs que se afastarem poderão receber o benefício direto do INSS. Conhece algum futuro papai que precisa saber disso?",
+    "tags": [
+     "#Direitos",
+     "#Paternidade"
+    ]
+   }
+  },
+  {
+   "url": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2027/01/01/carnaval-2027-veja-a-ordem-dos-desfiles-no-rio.ghtml",
+   "titulo": "Carnaval 2027: veja a ordem dos desfiles no Rio",
+   "fonte": "g1",
+   "dia": 1,
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/CsdapzDfLfug2622yj3S-tn8-Ww=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/t/ZCIVK2Slm2FnE578zwRA/sapucai-joao-salles-riotur.jpg",
+     "corte": [
+      0,
+      0,
+      1000,
+      1000
+     ]
+    }
+   ],
+   "jp": {
+    "titulo": "🎭 O Carnaval já tem ordem definida: 29 escolas vão passar pela Sapucaí entre os dias 5 e 9 de fevereiro",
+    "card_curto": "Sapucaí já tem ordem e data",
+    "card_longo": "Carnaval 2027: 29 escolas passam pela Sapucaí de 5 a 9 de fevereiro",
+    "desc": "🥁 São 17 escolas da Série Ouro, na sexta e no sábado, e 12 do Grupo Especial, de domingo a terça. 💚 A Mangueira é a última da lista na terça-feira. Para qual escola vai a sua torcida?",
+    "tags": [
+     "#Carnaval2027",
+     "#Sapucaí"
+    ]
+   },
+   "nb": {
+    "titulo": "🥁 Falta pouco para a folia: União de Maricá abre o Grupo Especial do Rio em 7 de fevereiro, e Mangueira fecha",
+    "card_curto": "Quem abre e fecha a Sapucaí",
+    "card_longo": "União de Maricá abre o Grupo Especial do Rio, e Mangueira encerra",
+    "desc": "✨ No domingo tem também Beija-Flor, Tuiuti e Vila Isabel; na segunda, Mocidade, Tijuca, Salgueiro e Imperatriz. 🎊 Portela, Viradouro, Grande Rio e Mangueira ficam com a terça. Qual noite parece mais forte para você?",
+    "tags": [
+     "#CarnavalRio",
+     "#EscolasDeSamba"
+    ]
+   }
+  },
+  {
+   "url": "https://www.metropoles.com/sao-paulo/reveillon-da-paulista-recebeu-multidao-para-celebrar-a-chegada-de-2027",
+   "titulo": "Réveillon da Paulista recebeu multidão para celebrar a chegada de 2027",
+   "fonte": "Metrópoles",
+   "dia": 1,
+   "fotos": [
+    {
+     "url": "https://i.metroimg.com/NRx4Q9Alt9ixF8Q1PSCMX77m6MjcxXY4enuwG1BzM78/w:600/q:85/f:webp/plain/https://images.metroimg.com/2027/01/reveillon-paulista-3.jpeg",
+     "corte": [
+      0,
+      0,
+      1000,
+      1000
+     ]
+    }
+   ],
+   "jp": {
+    "titulo": "🎆 Péricles puxou a contagem regressiva, e a Avenida Paulista recebeu 2027 com cerca de 16 minutos de fogos",
+    "card_curto": "Virada com Péricles em SP",
+    "card_longo": "Péricles puxa a virada na Paulista, com cerca de 16 minutos de fogos",
+    "desc": "🎤 Depois dos fogos, o cantor seguiu o show com Márcio Art, Salgadinho e Netinho de Paula no palco. 🏙️ Ao todo, a festa em São Paulo teve 14 horas de apresentações. Como foi a sua virada?",
+    "tags": [
+     "#Paulista",
+     "#Péricles"
+    ]
+   },
+   "nb": {
+    "titulo": "🥂 Multidão lota a Avenida Paulista na chegada de 2027, em festa com 14 horas de shows e muito pagode",
+    "card_curto": "Paulista lotada na virada",
+    "card_longo": "Multidão toma a Avenida Paulista e recebe 2027 com 14 horas de shows",
+    "desc": "🎶 Joelma, Alcione, Jão, Lauana Prado e Padre Marcelo Rossi também passaram pelo palco. 🎇 A virada aconteceu no show de Péricles, com cerca de 16 minutos de fogos. Você encararia essa multidão?",
+    "tags": [
+     "#AnoNovo2027",
+     "#SãoPaulo"
+    ]
+   }
+  },
+  {
+   "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/brasil-festeja-em-2027-o-centenario-de-tom-jobim-compositor-transcendental-que-fez-a-trilha-de-uma-nacao-moderna.ghtml",
+   "titulo": "Brasil festeja em 2027 o centenário de Tom Jobim, compositor transcendental que fez a trilha de uma nação moderna",
+   "fonte": "g1",
+   "dia": 1,
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/o915p65IWBaAfpCYBwi7nbyZv18=/1443x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/f/AJFokJS3qNCiLAJ3i5Wg/jobimcentenario1.jpg",
+     "corte": [
+      0,
+      0,
+      1000,
+      1000
+     ]
+    }
+   ],
+   "jp": {
+    "titulo": "🎹 2027 é o ano de Tom Jobim: centenário do maestro em 25 de janeiro terá shows, festivais, álbuns e livros",
+    "card_curto": "O ano do centenário de Tom",
+    "card_longo": "Centenário de Tom Jobim terá shows, festivais, álbuns e livros em 2027",
+    "desc": "🎼 O compositor carioca deixou 498 músicas, segundo levantamento do Ecad feito em 2024. 🌊 Entre elas estão Garota de Ipanema, Wave e Águas de Março. Qual é a sua preferida?",
+    "tags": [
+     "#TomJobim",
+     "#BossaNova"
+    ]
+   },
+   "nb": {
+    "titulo": "🎶 Ele fez Garota de Ipanema e mais 497 músicas: Brasil celebra em 2027 os 100 anos do nascimento de Tom Jobim",
+    "card_curto": "Os 100 anos de Tom Jobim",
+    "card_longo": "Autor de 498 músicas, Tom Jobim ganha um ano inteiro de homenagens",
+    "desc": "🇧🇷 Com formação clássica e influência do jazz, ele levou a música brasileira para o mundo e é idolatrado nos Estados Unidos e no Japão. 🎂 A data do centenário é 25 de janeiro. Que música dele não pode faltar na sua playlist?",
+    "tags": [
+     "#MúsicaBrasileira",
+     "#Centenário"
+    ]
+   }
+  }
+ ]
+}
