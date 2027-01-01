@@ -6,7 +6,8 @@
   "2026-12-31 19:00",
   "2026-12-31 22:00",
   "2027-01-01 06:00",
-  "2027-01-01 14:00"
+  "2027-01-01 14:00",
+  "2027-01-01 19:00"
  ],
  "noticias": [
   {
@@ -136,6 +137,26 @@
   {
    "url": "https://www.sonoticiaboa.com.br/2027/01/01/cesta-basica-sem-impostos-2027-alimentos",
    "titulo": "Cesta básica terá imposto zero em 2027; veja os alimentos beneficiados e quando começa"
+  },
+  {
+   "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2027/01/01/video-para-se-refrescar-no-calorao-de-quase-40oc-onca-pintada-nada-e-brinca-em-piscina.ghtml",
+   "titulo": "VÍDEO: para se refrescar no calorão de quase 40ºC, onça-pintada nada e faz 'piruetas' em piscina"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-anuncia-retorno-do-meio-campista-raphael-veiga-idolo-do-clube/",
+   "titulo": "Palmeiras anuncia retorno do meio-campista Raphael Veiga, ídolo do clube"
+  },
+  {
+   "url": "https://www.metropoles.com/entretenimento/campeao-do-bbb-movimenta-web-com-post-sobre-possivel-retorno-ao-reality",
+   "titulo": "Campeão do BBB movimenta web com post sobre possível retorno ao reality"
+  },
+  {
+   "url": "https://g1.globo.com/pop-arte/games/noticia/2027/01/01/tomb-raider-final-fantasy-os-games-e-trends-da-industria-de-jogos-para-ficar-de-olho-em-2027.ghtml",
+   "titulo": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027"
+  },
+  {
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/reveillon-2027-ranking-cidades-maior-publico",
+   "titulo": "Réveillon 2027: veja o ranking das 6 cidades que receberam mais público na virada"
   }
  ]
 }
