@@ -4,7 +4,8 @@
   "2026-12-31 06:00",
   "2026-12-31 14:00",
   "2026-12-31 19:00",
-  "2026-12-31 22:00"
+  "2026-12-31 22:00",
+  "2027-01-01 06:00"
  ],
  "noticias": [
   {
@@ -94,6 +95,26 @@
   {
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027",
    "titulo": "Corridas de rua marcam a virada do ano e inspiram metas para 2027"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/pop/filmes-de-2027-vingadores-shrek-5-e-frozen-3-lideram-estreias-do-ano/",
+   "titulo": "Filmes de 2027: “Vingadores”, “Shrek 5” e “Frozen 3” lideram estreias do ano"
+  },
+  {
+   "url": "https://www.metropoles.com/brasil/licenca-paternidade-dobra-e-passa-de-5-para-10-dias-a-partir-de-hoje-1o-1",
+   "titulo": "Licença-paternidade dobra e passa de 5 para 10 dias a partir de hoje (1º/1)"
+  },
+  {
+   "url": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2027/01/01/carnaval-2027-veja-a-ordem-dos-desfiles-no-rio.ghtml",
+   "titulo": "Carnaval 2027: veja a ordem dos desfiles no Rio"
+  },
+  {
+   "url": "https://www.metropoles.com/sao-paulo/reveillon-da-paulista-recebeu-multidao-para-celebrar-a-chegada-de-2027",
+   "titulo": "Réveillon da Paulista recebeu multidão para celebrar a chegada de 2027"
+  },
+  {
+   "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/brasil-festeja-em-2027-o-centenario-de-tom-jobim-compositor-transcendental-que-fez-a-trilha-de-uma-nacao-moderna.ghtml",
+   "titulo": "Brasil festeja em 2027 o centenário de Tom Jobim, compositor transcendental que fez a trilha de uma nação moderna"
   }
  ]
 }
