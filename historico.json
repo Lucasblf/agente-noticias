@@ -7,7 +7,8 @@
   "2026-12-31 22:00",
   "2027-01-01 06:00",
   "2027-01-01 14:00",
-  "2027-01-01 19:00"
+  "2027-01-01 19:00",
+  "2027-01-01 22:00"
  ],
  "noticias": [
   {
@@ -157,6 +158,26 @@
   {
    "url": "https://www.sonoticiaboa.com.br/2027/01/01/reveillon-2027-ranking-cidades-maior-publico",
    "titulo": "Réveillon 2027: veja o ranking das 6 cidades que receberam mais público na virada"
+  },
+  {
+   "url": "https://www.metropoles.com/celebridades/neymar-curte-festa-de-reveillon-apos-virada-em-casa-com-filha-recem-nascida",
+   "titulo": "Neymar curte festa de Réveillon após virada em casa com filha recém-nascida"
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+   "titulo": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza"
+  },
+  {
+   "url": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2027/01/01/veja-programacao-completa-da-quarta-noite-do-festival-virada-salvador-2027.ghtml",
+   "titulo": "Ludmilla, Léo Santana e a dupla Zé Neto e Cristiano: veja programação completa da 4ª noite do Festival Virada Salvador 2027"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-anuncia-contratacao-do-tecnico-rafael-guanaes-ex-mirassol/",
+   "titulo": "São Paulo anuncia contratação do técnico Rafael Guanaes, ex-Mirassol"
+  },
+  {
+   "url": "https://www.metropoles.com/esportes/torcida-do-river-plate-esgota-ingressos-para-amistoso-contra-inter-miami",
+   "titulo": "Torcida do River Plate esgota ingressos para amistoso contra Inter Miami"
   }
  ]
 }
