@@ -8,7 +8,8 @@
   "2027-01-01 06:00",
   "2027-01-01 14:00",
   "2027-01-01 19:00",
-  "2027-01-01 22:00"
+  "2027-01-01 22:00",
+  "2027-01-02 06:00"
  ],
  "noticias": [
   {
@@ -178,6 +179,26 @@
   {
    "url": "https://www.metropoles.com/esportes/torcida-do-river-plate-esgota-ingressos-para-amistoso-contra-inter-miami",
    "titulo": "Torcida do River Plate esgota ingressos para amistoso contra Inter Miami"
+  },
+  {
+   "url": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/02/lobo-guara-visita-santuario-em-minas-gerais-ha-mais-de-40-anos-conheca-a-hora-do-lobo.ghtml",
+   "titulo": "Lobo-guará visita santuário em Minas Gerais há mais de 40 anos; conheça a 'Hora do Lobo'"
+  },
+  {
+   "url": "https://www.cnnbrasil.com.br/esportes/futebol/copinha-2027-comeca-neste-sabado-2-veja-jogos-do-dia/",
+   "titulo": "Copinha 2027 começa neste sábado (2); veja jogos do dia"
+  },
+  {
+   "url": "https://g1.globo.com/educacao/noticia/2027/01/02/2027-superprimo-curiosidades-matematicas-novo-ano.ghtml",
+   "titulo": "2027 é um 'superprimo': veja 7 curiosidades matemáticas do novo ano"
+  },
+  {
+   "url": "https://www.metropoles.com/ciencia/visao-ampla-do-telescopio-roman-deve-ampliar-mapa-do-universo-em-2027",
+   "titulo": "Visão ampla do telescópio Roman deve ampliar mapa do universo em 2027"
+  },
+  {
+   "url": "https://www.metropoles.com/brasil/novas-regras-aposentadoria-2027",
+   "titulo": "Entenda o que muda com as novas regras para aposentadoria em 2027"
   }
  ]
 }
